@@ -1,6 +1,6 @@
 # Code for "GDAs-OT:  Prediction Method of Gene-Disease Associations Based on Optimal Transport for Identifying Genes Related to Immune-Related Adverse Events"
 
-Authors: Anonymous
+Authors: Ruhao Liu, Suixue Wang, Hang Yu, Peng Li∗ and Qingchen Zhang∗
 
 This directory contains implementations of GDAs-OT framework.
 
@@ -41,3 +41,9 @@ you also can change hyper-parameters. For example:
 $ python main.py --GCN_epochs 20 --MLP_epochs 15 --cost_type cosine --loss_type L2 --lr 0.001 --alpha 0.1 --beta 5.0 --margin 3.0 --sample_num 10000 --has_ot_matrix --model_controller gda_prediction 
 ```
 
+## Contact:
+Please send any questions or found bugs to Ruhao Liu [lrh@hainanu.edu.cn](mailto:lrh@hainanu.edu.cn).
+
+## Please consider citing the following reference:
+
+https://doi.org/10.24963/ijcai.2026/623
